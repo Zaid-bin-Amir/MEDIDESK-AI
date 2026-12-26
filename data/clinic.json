@@ -1,0 +1,39 @@
+{
+  "name": "Demo Clinic",
+  "name_ar": "العيادة التجريبية",
+  "branches": [
+    {"id": "dubai", "name": "Dubai", "name_ar": "دبي", "timezone": "Asia/Dubai",
+     "emergency_number": "998", "latitude": 25.2048, "longitude": 55.2708},
+    {"id": "riyadh", "name": "Riyadh", "name_ar": "الرياض", "timezone": "Asia/Riyadh",
+     "emergency_number": "997", "latitude": 24.7136, "longitude": 46.6753}
+  ],
+  "specialties": [
+    {"id": "dental", "name": "Dental", "name_ar": "الأسنان",
+     "keywords": ["dental", "dentist", "tooth", "teeth", "gum", "cavity", "braces", "dant", "daant", "أسنان", "اسنان", "سن", "ضرس", "لثة"]},
+    {"id": "dermatology", "name": "Skin & Cosmetic", "name_ar": "الجلدية والتجميل",
+     "keywords": ["skin", "derma", "acne", "rash", "botox", "filler", "laser", "hair", "cosmetic", "jild", "جلد", "جلدية", "بشرة", "حبوب", "ليزر", "بوتوكس", "تجميل"]},
+    {"id": "general", "name": "General Medicine", "name_ar": "الطب العام",
+     "keywords": ["general", "fever", "cough", "flu", "headache", "stomach", "bukhar", "khansi", "dard", "حمى", "كحة", "صداع", "معدة", "عام"]}
+  ],
+  "doctors": [
+    {"id": "d1", "name": "Dr. Sara", "name_ar": "د. سارة", "specialty": "dental", "branch": "dubai"},
+    {"id": "d2", "name": "Dr. Omar", "name_ar": "د. عمر", "specialty": "dermatology", "branch": "dubai"},
+    {"id": "d3", "name": "Dr. Hina", "name_ar": "د. هنا", "specialty": "general", "branch": "dubai"},
+    {"id": "d4", "name": "Dr. Khalid", "name_ar": "د. خالد", "specialty": "dental", "branch": "riyadh"},
+    {"id": "d5", "name": "Dr. Noura", "name_ar": "د. نورة", "specialty": "dermatology", "branch": "riyadh"},
+    {"id": "d6", "name": "Dr. Faisal", "name_ar": "د. فيصل", "specialty": "general", "branch": "riyadh"}
+  ],
+  "schedule": {"closed_weekdays": [4], "start_hour": 9, "end_hour": 17, "slot_minutes": 30, "days_ahead": 7},
+  "insurance": ["Daman", "Bupa Arabia", "Tawuniya", "AXA", "Self-pay"],
+  "faqs": [
+    {"keywords": ["timing", "hours", "open", "waqt", "أوقات", "الدوام", "تفتحون"],
+     "en": "We are open Saturday to Thursday, 9 AM to 5 PM. Friday is closed.",
+     "ar": "نعمل من السبت إلى الخميس من 9 صباحاً حتى 5 مساءً. الجمعة مغلق."},
+    {"keywords": ["insurance", "تأمين", "التأمين"],
+     "en": "We accept: Daman, Bupa Arabia, Tawuniya, AXA and self-pay. Please confirm your plan with reception.",
+     "ar": "نقبل: ضمان، بوبا العربية، التعاونية، أكسا والدفع الذاتي. يرجى تأكيد خطتك مع الاستقبال."},
+    {"keywords": ["location", "address", "where", "kahan", "موقع", "العنوان", "وين"],
+     "en": "We have branches in Dubai and Riyadh. On WhatsApp we send the map pin after booking.",
+     "ar": "لدينا فروع في دبي والرياض. نرسل الموقع على واتساب بعد الحجز."}
+  ]
+}
